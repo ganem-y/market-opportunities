@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Opportunities</title>
+  <meta name="description" content="Dashboard personnel des opportunités en finance de marché et commodities.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">FINANCE DE MARCHÉ · COMMODITIES</p>
+      <h1>Market Opportunities</h1>
+      <p class="subtitle">Les offres détectées par le robot, triées selon leur première apparition.</p>
+    </div>
+    <div class="updated" id="updated">Mise à jour…</div>
+  </header>
+
+  <main>
+    <section class="metrics" aria-label="Résumé">
+      <div><strong id="activeCount">—</strong><span>offres au dernier passage</span></div>
+      <div><strong id="newWeekCount">—</strong><span>nouvelles sur 7 jours</span></div>
+      <div><strong id="companyCount">—</strong><span>entreprises</span></div>
+    </section>
+
+    <section class="filters" aria-label="Filtres">
+      <label class="search">Rechercher<input id="search" type="search" placeholder="Trader, oil, structuration…"></label>
+      <label>Entreprise<select id="company"><option value="">Toutes</option></select></label>
+      <label>Contrat<select id="category"><option value="">Tous</option></select></label>
+      <label>Lieu<select id="market"><option value="">Tous</option></select></label>
+      <label class="toggle"><input id="recentOnly" type="checkbox"> 7 derniers jours</label>
+    </section>
+
+    <div class="result-line"><span id="resultCount">0 offre</span><button id="reset" type="button">Réinitialiser</button></div>
+    <section id="offers" class="offers" aria-live="polite"></section>
+  </main>
+
+  <template id="offerTemplate">
+    <article class="offer">
+      <div class="offer-top"><span class="company"></span><span class="freshness"></span></div>
+      <h2 class="programme"></h2>
+      <div class="tags"><span class="category"></span><span class="location"></span></div>
+      <div class="offer-bottom"><span class="seen"></span><a class="apply" target="_blank" rel="noopener">Voir l’offre <span aria-hidden="true">↗</span></a></div>
+    </article>
+  </template>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
