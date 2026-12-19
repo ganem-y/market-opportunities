@@ -1,71 +1,98 @@
-const response = await fetch("data.json", { cache: "no-store" });
-if (!response.ok) throw new Error("Les données du dashboard sont indisponibles.");
-const data = await response.json();
-const offers = data.offers || [];
+const $ = id => document.getElementById(id);
+const contracts = new Map([
+  ["Stage / Internship", ["Stage", "stage"]],
+  ["Summer Internship", ["Summer", "summer"]],
+  ["Off-Cycle Internship", ["Off-cycle", "offcycle"]],
+  ["Graduate Programme", ["Graduate", "graduate"]],
+  ["VIE", ["VIE", "vie"]],
+  ["CDI / Permanent", ["CDI", "cdi"]],
+]);
+const date = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric" });
+const timestamp = new Intl.DateTimeFormat("fr-FR", {dateStyle:"medium", timeStyle:"short"});
+const fold = value => value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+const recent = offer => Date.now() - Date.parse(offer.firstSeenAt) < 7 * 86400000;
+const plural = (n, word) => n + " " + word + (n > 1 ? "s" : "");
 
-const elements = Object.fromEntries([
-  "updated", "activeCount", "newWeekCount", "companyCount", "search", "company",
-  "category", "market", "recentOnly", "resultCount", "reset", "offers", "offerTemplate",
-].map((id) => [id, document.getElementById(id)]));
-
-const formatDate = (value) => value ? new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(value)) : "date inconnue";
-const daysSince = (value) => value ? Math.floor((Date.now() - new Date(value).getTime()) / 86_400_000) : Infinity;
-const unique = (key) => [...new Set(offers.map((offer) => offer[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
-
-for (const [id, key] of [["company", "company"], ["category", "category"], ["market", "market"]]) {
-  for (const value of unique(key)) elements[id].add(new Option(value, value));
-}
-
-elements.updated.textContent = `Dernier passage : ${formatDate(data.generatedAt)}`;
-elements.activeCount.textContent = offers.length;
-elements.newWeekCount.textContent = offers.filter((offer) => daysSince(offer.firstSeenAt) < 7).length;
-elements.companyCount.textContent = new Set(offers.map((offer) => offer.company)).size;
-
-function render() {
-  const query = elements.search.value.trim().toLocaleLowerCase("fr-FR");
-  const filtered = offers.filter((offer) => {
-    const haystack = `${offer.company} ${offer.programme} ${offer.location} ${offer.category}`.toLocaleLowerCase("fr-FR");
-    return (!query || haystack.includes(query))
-      && (!elements.company.value || offer.company === elements.company.value)
-      && (!elements.category.value || offer.category === elements.category.value)
-      && (!elements.market.value || offer.market === elements.market.value)
-      && (!elements.recentOnly.checked || daysSince(offer.firstSeenAt) < 7);
-  });
-
-  elements.resultCount.textContent = `${filtered.length} offre${filtered.length > 1 ? "s" : ""}`;
-  elements.offers.replaceChildren(...filtered.map((offer) => {
-    const node = elements.offerTemplate.content.firstElementChild.cloneNode(true);
-    node.querySelector(".company").textContent = offer.company;
-    node.querySelector(".programme").textContent = offer.programme;
-    node.querySelector(".category").textContent = offer.category;
-    node.querySelector(".location").textContent = offer.location || offer.market;
-    node.querySelector(".seen").textContent = `Détectée le ${formatDate(offer.firstSeenAt)}`;
-    const freshness = node.querySelector(".freshness");
-    const age = daysSince(offer.firstSeenAt);
-    freshness.textContent = age <= 0 ? "Nouveau" : age + " j";
-    if (age < 7) freshness.classList.add("new");
-    const link = node.querySelector(".apply");
-    link.href = offer.applicationUrl;
-    return node;
-  }));
-
-  if (filtered.length === 0) {
-    const empty = document.createElement("p");
-    empty.className = "empty";
-    empty.textContent = "Aucune offre ne correspond à ces filtres.";
-    elements.offers.append(empty);
+function card(offer) {
+  const node = $("offerTemplate").content.firstElementChild.cloneNode(true);
+  const [label, type] = contracts.get(offer.category);
+  node.dataset.type = type;
+  const logo = node.querySelector(".logo");
+  logo.textContent = offer.company.split(/\s+/).slice(0, 2).map(word => word[0]).join("").toUpperCase();
+  if (offer.logo) {
+    const img = new Image();
+    img.alt = "";
+    img.onload = () => logo.replaceChildren(img);
+    img.src = "logos/" + encodeURIComponent(offer.logo);
   }
+  node.querySelector(".company").textContent = offer.company;
+  node.querySelector(".programme").textContent = offer.programme;
+  node.querySelector(".category").textContent = label;
+  node.querySelector(".location").textContent = (offer.location || offer.market)
+    .replace(", Ile-de-France, France", ", France").replace("La Defense", "La Défense");
+  const seen = node.querySelector(".seen");
+  const first = new Date(offer.firstSeenAt);
+  seen.dateTime = offer.firstSeenAt;
+  seen.title = "Première détection : " + timestamp.format(first);
+  seen.textContent = "Détectée le " + date.format(first);
+  if (Date.now() - first < 86400000) {
+    seen.classList.add("fresh");
+    seen.textContent = "Nouvelle · " + date.format(first);
+  }
+  const link = node.querySelector(".apply");
+  link.href = offer.applicationUrl;
+  link.setAttribute("aria-label", "Voir l’offre : " + offer.programme + " — " + offer.company);
+  return node;
 }
 
-for (const element of [elements.search, elements.company, elements.category, elements.market, elements.recentOnly]) {
-  element.addEventListener("input", render);
-}
-elements.reset.addEventListener("click", () => {
-  elements.search.value = "";
-  elements.company.value = "";
-  elements.category.value = "";
-  elements.market.value = "";
-  elements.recentOnly.checked = false;
+function start({ offers, generatedAt }) {
+  const unique = key => [...new Set(offers.map(o => o[key]))].sort((a,b) => a.localeCompare(b,"fr"));
+  for (const key of ["company", "market"]) {
+    for (const value of unique(key)) $(key).add(new Option(value, value));
+  }
+  $("updated").textContent = "Mis à jour le " + timestamp.format(new Date(generatedAt));
+  $("summary").textContent = plural(offers.length, "offre") + " · " + plural(unique("company").length, "entreprise");
+  $("week").textContent = offers.filter(recent).length;
+  for (const key of unique("category")) if (!contracts.has(key)) contracts.set(key, [key, "other"]);
+  let category = "";
+  const buttons = new Map();
+  for (const [key, [label,type]] of [["", ["Tous", "all"]], ...contracts]) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.type = type;
+    button.append(label, document.createElement("span"));
+    button.onclick = () => { category = category === key ? "" : key; render(); };
+    buttons.set(key,button);
+    $("contracts").append(button);
+  }
+  const cards = new Map(offers.map(offer => [offer, card(offer)]));
+  function render() {
+    const query = fold($("search").value.trim());
+    const matches = offers.filter(o =>
+      (!$("company").value || o.company === $("company").value)
+      && (!$("market").value || o.market === $("market").value)
+      && (!$("recentOnly").checked || recent(o))
+      && fold([o.company, o.programme, o.location, o.category, contracts.get(o.category)[0]].join(" ")).includes(query));
+    for (const [key, button] of buttons) {
+      button.setAttribute("aria-pressed", key === category);
+      button.lastElementChild.textContent = key ? matches.filter(o => o.category === key).length : matches.length;
+    }
+    const filtered = matches.filter(o => !category || o.category === category);
+    $("reset").hidden = !(query || category || $("company").value || $("market").value || $("recentOnly").checked);
+    $("resultCount").textContent = filtered.length ? plural(filtered.length, "offre") + " · Plus récentes en premier" : "Aucune offre pour ces filtres.";
+    $("offers").replaceChildren(...filtered.map(o => cards.get(o)));
+  }
+  $("filters").onsubmit = event => event.preventDefault();
+  $("filters").oninput = render;
+  $("reset").onclick = () => { $("filters").reset(); category = ""; render(); };
   render();
-});
-render();
+}
+
+try {
+  const response = await fetch("data.json", {cache: "no-store"});
+  if (!response.ok) throw new Error(response.status);
+  start(await response.json());
+} catch (error) {
+  $("updated").textContent = "Offres indisponibles. Recharge la page.";
+  console.error(error);
+}
