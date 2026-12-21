@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-21T09:17:23.582Z",
+  "generatedAt": "2026-12-21T19:15:24.490Z",
   "offers": [
+    {
+      "company": "Société Générale",
+      "logo": "careers.societegenerale.com.png",
+      "programme": "Global Structured Trade Finance Sales Development",
+      "category": "Stage / Internship",
+      "market": "France",
+      "location": "Puteaux, France",
+      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/global-structured-trade-finance-sales-development-2078-fr",
+      "firstSeenAt": "2026-12-21T19:15:24.490Z"
+    },
+    {
+      "company": "Natixis",
+      "logo": "natixis.groupebpce.com.png",
+      "programme": "V.I.E. - 12 months - Sales Assistant F/M - Milan",
+      "category": "VIE",
+      "market": "International (VIE)",
+      "location": "Milan, Italie, International",
+      "applicationUrl": "https://recrutement.natixis.com/job/v-i-e-12-months-sales-assistant-f-m-milan",
+      "firstSeenAt": "2026-12-21T19:15:24.490Z"
+    },
+    {
+      "company": "COFCO International",
+      "logo": "www.cofcointernational.com.jpg",
+      "programme": "Trader",
+      "category": "CDI / Permanent",
+      "market": "Suisse",
+      "location": "Suisse",
+      "applicationUrl": "https://careers.cofcointernational.com/job/Ch%C3%AAne-Bougeries-Trader-Gene/1380761857/",
+      "firstSeenAt": "2026-12-21T19:15:24.490Z"
+    },
     {
       "company": "Revaia",
       "logo": "www.revaia.com.png",
@@ -134,16 +164,6 @@
     {
       "company": "Natixis",
       "logo": "natixis.groupebpce.com.png",
-      "programme": "Capital Market Structurer (F/H)",
-      "category": "CDI / Permanent",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/capital-market-structurer-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
       "programme": "Stage - 6 mois - Chargé d'Affaires Infra & Energy finance - F/H",
       "category": "Stage / Internship",
       "market": "France",
@@ -159,26 +179,6 @@
       "market": "France",
       "location": "Paris, Ile-de-France, France",
       "applicationUrl": "https://recrutement.natixis.com/job/it-quant-pretrade-and-xva-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Post Trade Services Analyst",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/glasgow/post-trade-services-analyst/13015/104770371952",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "TotalEnergies Trading",
-      "logo": "careers.totalenergies.com.png",
-      "programme": "VIE – Gas & LNG Asset Analyst (M/F) – India",
-      "category": "VIE",
-      "market": "International (VIE)",
-      "location": "International (VIE)",
-      "applicationUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/VIE-Analyste-Actifs-Gaz-GNL-H-F-Inde/88311",
       "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
@@ -260,16 +260,6 @@
       "location": "Paris, Ile-de-France, France",
       "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-alternative-credit-structuring-f-h",
       "firstSeenAt": "2026-12-17T19:09:27.637Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Assistant Sales Fixed Income",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Puteaux, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/assistant-sales-fixed-income-171-fr",
-      "firstSeenAt": "2026-12-16T18:07:15.383Z"
     },
     {
       "company": "Natixis",
@@ -430,16 +420,6 @@
       "location": "France",
       "applicationUrl": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=352955",
       "firstSeenAt": "2026-10-22T01:39:03.821Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Corporate Loan Syndicate F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-corporate-loan-syndicate-f-h",
-      "firstSeenAt": "2026-10-13T17:42:44.287Z"
     },
     {
       "company": "Natixis",
