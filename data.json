@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-22T09:09:20.207Z",
+  "generatedAt": "2026-12-22T17:00:05.567Z",
   "offers": [
+    {
+      "company": "Société Générale",
+      "logo": "careers.societegenerale.com.png",
+      "programme": "Cash Equity Sales Assistant",
+      "category": "Stage / Internship",
+      "market": "France",
+      "location": "La Defense, France",
+      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/cash-equity-sales-assistant-2205-fr",
+      "firstSeenAt": "2026-12-22T17:00:05.567Z"
+    },
+    {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "PC Prime Equities Analyst",
+      "category": "Stage / Internship",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597440",
+      "firstSeenAt": "2026-12-22T17:00:05.567Z"
+    },
+    {
+      "company": "Axpo",
+      "logo": "careers.axpo.com.png",
+      "programme": "Energy Trading Desk Support Coordinator (f/m/d)",
+      "category": "CDI / Permanent",
+      "market": "Suisse",
+      "location": "Suisse",
+      "applicationUrl": "https://careers.axpo.com/jobs/8933373-energy-trading-desk-support-coordinator-f-m-d",
+      "firstSeenAt": "2026-12-22T17:00:05.567Z"
+    },
     {
       "company": "Société Générale",
       "logo": "careers.societegenerale.com.png",
@@ -9,16 +39,6 @@
       "market": "France",
       "location": "Puteaux, France",
       "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/global-structured-trade-finance-sales-development-2078-fr",
-      "firstSeenAt": "2026-12-21T19:15:24.490Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "V.I.E. - 12 months - Sales Assistant F/M - Milan",
-      "category": "VIE",
-      "market": "International (VIE)",
-      "location": "Milan, Italie, International",
-      "applicationUrl": "https://recrutement.natixis.com/job/v-i-e-12-months-sales-assistant-f-m-milan",
       "firstSeenAt": "2026-12-21T19:15:24.490Z"
     },
     {
@@ -39,16 +59,6 @@
       "market": "France",
       "location": "France",
       "applicationUrl": "https://jobs.smartrecruiters.com/Revaia/744000164610858-energy-transition-growth-equity-investment-intern",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Cash Equity Sales Assistant",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "La Defense, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/cash-equity-sales-assistant-1817-fr",
       "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
