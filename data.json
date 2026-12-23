@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-22T22:11:02.878Z",
+  "generatedAt": "2026-12-23T02:36:01.880Z",
   "offers": [
+    {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "Banking Off Cycle Internship Programme 2027 Paris",
+      "category": "Off-Cycle Internship",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/paris/banking-off-cycle-internship-programme-2027-paris/13015/100032501488",
+      "firstSeenAt": "2026-12-23T02:36:01.880Z"
+    },
     {
       "company": "Barclays",
       "logo": "home.barclays.png",
@@ -9,26 +19,6 @@
       "market": "Monaco",
       "location": "Monaco",
       "applicationUrl": "https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568",
-      "firstSeenAt": "2026-12-22T22:11:02.878Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Analyst - PC & FC Casablanca FGAAP",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688",
-      "firstSeenAt": "2026-12-22T22:11:02.878Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Product Control Valuations -Analyst",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/chennai/product-control-valuations-analyst/13015/103213601520",
       "firstSeenAt": "2026-12-22T22:11:02.878Z"
     },
     {
