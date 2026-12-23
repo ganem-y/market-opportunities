@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-23T02:36:01.880Z",
+  "generatedAt": "2026-12-23T10:24:21.936Z",
   "offers": [
+    {
+      "company": "Citi",
+      "logo": "www.citi.com.png",
+      "programme": "XVA Trader, Cross Asset",
+      "category": "CDI / Permanent",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://jobs.citi.com/job/paris/xva-trader-cross-asset/287/104957475328",
+      "firstSeenAt": "2026-12-23T10:24:21.936Z"
+    },
+    {
+      "company": "Citi",
+      "logo": "www.citi.com.png",
+      "programme": "XVA Trader, Cross Asset",
+      "category": "CDI / Permanent",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://jobs.citi.com/job/london/xva-trader-cross-asset/287/104957475312",
+      "firstSeenAt": "2026-12-23T10:24:21.936Z"
+    },
+    {
+      "company": "TotalEnergies Trading",
+      "logo": "careers.totalenergies.com.png",
+      "programme": "Innovation Strategy & Digital Transformation Intern",
+      "category": "Graduate Programme",
+      "market": "Suisse",
+      "location": "Suisse",
+      "applicationUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Innovation-Strategy-Digital-Transformation-Intern/88771",
+      "firstSeenAt": "2026-12-23T10:24:21.936Z"
+    },
     {
       "company": "Barclays",
       "logo": "home.barclays.png",
