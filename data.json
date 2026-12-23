@@ -1,25 +1,55 @@
 {
-  "generatedAt": "2026-12-23T10:24:21.936Z",
+  "generatedAt": "2026-12-23T18:01:06.010Z",
   "offers": [
     {
-      "company": "Citi",
-      "logo": "www.citi.com.png",
-      "programme": "XVA Trader, Cross Asset",
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "KYC processing analyst",
       "category": "CDI / Permanent",
       "market": "Monaco",
       "location": "Monaco",
-      "applicationUrl": "https://jobs.citi.com/job/paris/xva-trader-cross-asset/287/104957475328",
-      "firstSeenAt": "2026-12-23T10:24:21.936Z"
+      "applicationUrl": "https://search.jobs.barclays/job/noida/kyc-processing-analyst/13015/104305601856",
+      "firstSeenAt": "2026-12-23T18:01:06.010Z"
     },
     {
-      "company": "Citi",
-      "logo": "www.citi.com.png",
-      "programme": "XVA Trader, Cross Asset",
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "PC Prime Equities Analyst",
+      "category": "Stage / Internship",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597088",
+      "firstSeenAt": "2026-12-23T18:01:06.010Z"
+    },
+    {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "PC Prime Equities Analyst",
+      "category": "Stage / Internship",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/pune/pc-prime-equities-analyst/13015/103245536768",
+      "firstSeenAt": "2026-12-23T18:01:06.010Z"
+    },
+    {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "Application Support Analyst",
       "category": "CDI / Permanent",
       "market": "Monaco",
       "location": "Monaco",
-      "applicationUrl": "https://jobs.citi.com/job/london/xva-trader-cross-asset/287/104957475312",
-      "firstSeenAt": "2026-12-23T10:24:21.936Z"
+      "applicationUrl": "https://search.jobs.barclays/job/knutsford/application-support-analyst/13015/104972321024",
+      "firstSeenAt": "2026-12-23T18:01:06.010Z"
+    },
+    {
+      "company": "Cargill",
+      "logo": "www.cargill.com.png",
+      "programme": "Diamond V - Ruminants Sales - Mountain Southwest (TX & NM)",
+      "category": "CDI / Permanent",
+      "market": "Suisse",
+      "location": "Suisse",
+      "applicationUrl": "https://careers.cargill.com/en/job/amarillo/diamond-v-ruminants-sales-mountain-southwest-tx-and-nm/23251/101137499392",
+      "firstSeenAt": "2026-12-23T18:01:06.010Z"
     },
     {
       "company": "TotalEnergies Trading",
@@ -30,26 +60,6 @@
       "location": "Suisse",
       "applicationUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Innovation-Strategy-Digital-Transformation-Intern/88771",
       "firstSeenAt": "2026-12-23T10:24:21.936Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Banking Off Cycle Internship Programme 2027 Paris",
-      "category": "Off-Cycle Internship",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/paris/banking-off-cycle-internship-programme-2027-paris/13015/100032501488",
-      "firstSeenAt": "2026-12-23T02:36:01.880Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Analyst - Reporting & Insights",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568",
-      "firstSeenAt": "2026-12-22T22:11:02.878Z"
     },
     {
       "company": "Société Générale",
@@ -430,16 +440,6 @@
       "location": "France",
       "applicationUrl": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1580-2027-Global-Markets-NAIM-FSOPS-6-Month-Off-Cycle-Internship-Paris/en-GB",
       "firstSeenAt": "2026-11-12T12:54:58.267Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Analyste IA Agentique – Automatisation de stratégies de trading",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "La Defense, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr",
-      "firstSeenAt": "2026-11-11T01:20:40.697Z"
     },
     {
       "company": "Natixis",
