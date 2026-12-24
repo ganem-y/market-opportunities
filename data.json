@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-24T03:29:39.016Z",
+  "generatedAt": "2026-12-24T11:43:39.111Z",
   "offers": [
+    {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "Executive assistant",
+      "category": "CDI / Permanent",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/gurugram/executive-assistant/13015/103565434464",
+      "firstSeenAt": "2026-12-24T11:43:39.111Z"
+    },
+    {
+      "company": "Cargill",
+      "logo": "www.cargill.com.png",
+      "programme": "Consultant, Data Analytics & Reporting - Ag & Trading",
+      "category": "CDI / Permanent",
+      "market": "Suisse",
+      "location": "Suisse",
+      "applicationUrl": "https://careers.cargill.com/en/job/bengaluru/consultant-data-analytics-and-reporting-ag-and-trading/23251/105000280384",
+      "firstSeenAt": "2026-12-24T11:43:39.111Z"
+    },
     {
       "company": "Barclays",
       "logo": "home.barclays.png",
@@ -20,26 +40,6 @@
       "location": "Monaco",
       "applicationUrl": "https://search.jobs.barclays/job/new-york/equity-research-analyst-summer-internship-program-2027-new-york/13015/89060416480",
       "firstSeenAt": "2026-12-24T03:29:39.016Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Investment Bank Mining, Associate",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/toronto/investment-bank-mining-associate/13015/104319021728",
-      "firstSeenAt": "2026-12-24T03:29:39.016Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "PC Prime Equities Analyst",
-      "category": "Stage / Internship",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597088",
-      "firstSeenAt": "2026-12-23T18:01:06.010Z"
     },
     {
       "company": "TotalEnergies Trading",
@@ -62,6 +62,16 @@
       "firstSeenAt": "2026-12-22T17:00:05.567Z"
     },
     {
+      "company": "Barclays",
+      "logo": "home.barclays.png",
+      "programme": "PC Prime Equities Analyst",
+      "category": "Stage / Internship",
+      "market": "Monaco",
+      "location": "Monaco",
+      "applicationUrl": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597440",
+      "firstSeenAt": "2026-12-22T17:00:05.567Z"
+    },
+    {
       "company": "Axpo",
       "logo": "careers.axpo.com.png",
       "programme": "Energy Trading Desk Support Coordinator (f/m/d)",
@@ -79,6 +89,16 @@
       "market": "France",
       "location": "Puteaux, France",
       "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/global-structured-trade-finance-sales-development-2078-fr",
+      "firstSeenAt": "2026-12-21T19:15:24.490Z"
+    },
+    {
+      "company": "Natixis",
+      "logo": "natixis.groupebpce.com.png",
+      "programme": "V.I.E. - 12 months - Sales Assistant F/M - Milan",
+      "category": "VIE",
+      "market": "International (VIE)",
+      "location": "Milan, Italie, International",
+      "applicationUrl": "https://recrutement.natixis.com/job/v-i-e-12-months-sales-assistant-f-m-milan",
       "firstSeenAt": "2026-12-21T19:15:24.490Z"
     },
     {
@@ -239,16 +259,6 @@
       "market": "Suisse",
       "location": "Suisse",
       "applicationUrl": "https://careers.axpo.com/jobs/8912932-intern-energy-markets-analysis-f-m-d",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Axpo",
-      "logo": "careers.axpo.com.png",
-      "programme": "Market Risk Analyst (f/m/d)",
-      "category": "Stage / Internship",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://careers.axpo.com/jobs/8911522-market-risk-analyst-f-m-d",
       "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
