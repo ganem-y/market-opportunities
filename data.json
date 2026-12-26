@@ -1,55 +1,15 @@
 {
-  "generatedAt": "2026-12-26T15:01:34.456Z",
+  "generatedAt": "2026-12-26T18:24:22.773Z",
   "offers": [
     {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Analyst - Capital & Leverage Management,",
-      "category": "CDI / Permanent",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/chennai/analyst-capital-and-leverage-management/13015/104919808880",
-      "firstSeenAt": "2026-12-24T23:37:32.349Z"
-    },
-    {
-      "company": "Barclays",
-      "logo": "home.barclays.png",
-      "programme": "Analyst - SP Product Control",
-      "category": "Stage / Internship",
-      "market": "Monaco",
-      "location": "Monaco",
-      "applicationUrl": "https://search.jobs.barclays/job/chennai/analyst-sp-product-control/13015/103245536832",
-      "firstSeenAt": "2026-12-24T18:57:12.032Z"
-    },
-    {
-      "company": "TotalEnergies Trading",
-      "logo": "careers.totalenergies.com.png",
-      "programme": "Digital & Innovation Intern",
-      "category": "Graduate Programme",
+      "company": "Vitol",
+      "logo": "www.vitol.com.png",
+      "programme": "ETRM Application Support Analyst",
+      "category": "Non précisé",
       "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Digital-Innovation-Intern/88923",
-      "firstSeenAt": "2026-12-24T18:57:12.032Z"
-    },
-    {
-      "company": "TotalEnergies Trading",
-      "logo": "careers.totalenergies.com.png",
-      "programme": "Innovation Strategy & Digital Transformation Intern",
-      "category": "Graduate Programme",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Innovation-Strategy-Digital-Transformation-Intern/88771",
-      "firstSeenAt": "2026-12-23T10:24:21.936Z"
-    },
-    {
-      "company": "Axpo",
-      "logo": "careers.axpo.com.png",
-      "programme": "Energy Trading Desk Support Coordinator (f/m/d)",
-      "category": "CDI / Permanent",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://careers.axpo.com/jobs/8933373-energy-trading-desk-support-coordinator-f-m-d",
-      "firstSeenAt": "2026-12-22T17:00:05.567Z"
+      "location": "Geneva, Suisse",
+      "applicationUrl": "https://jobs.smartrecruiters.com/Vitol/744000160679238",
+      "firstSeenAt": "2026-12-26T18:24:22.773Z"
     },
     {
       "company": "Natixis",
@@ -65,41 +25,11 @@
       "company": "COFCO International",
       "logo": "www.cofcointernational.com.jpg",
       "programme": "Trader",
-      "category": "CDI / Permanent",
+      "category": "Non précisé",
       "market": "Suisse",
-      "location": "Suisse",
+      "location": "Chêne-Bougeries, Suisse",
       "applicationUrl": "https://careers.cofcointernational.com/job/Ch%C3%AAne-Bougeries-Trader-Gene/1380761857/",
       "firstSeenAt": "2026-12-21T19:15:24.490Z"
-    },
-    {
-      "company": "Revaia",
-      "logo": "www.revaia.com.png",
-      "programme": "Energy Transition Growth Equity - Investment Intern",
-      "category": "Off-Cycle Internship",
-      "market": "France",
-      "location": "France",
-      "applicationUrl": "https://jobs.smartrecruiters.com/Revaia/744000164610858-energy-transition-growth-equity-investment-intern",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Stage Assistant Chargé de Relations Bancaires en Middle Office Grandes Entreprises",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-charge-de-relations-bancaires-en-middle-office-grandes-entreprises-1755-fr",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Gestionnaire Back Office financements Matières premières",
-      "category": "CDI / Permanent",
-      "market": "France",
-      "location": "La Defense, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/gestionnaire-back-office-financements-matieres-premieres-26000M2X-fr",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
       "company": "Société Générale",
@@ -134,26 +64,6 @@
     {
       "company": "Natixis",
       "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Digital Solutions Trade Finance F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Charenton le pont, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-digital-solutions-trade-finance-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Assistant Chargé d'Affaires - Critical Metals & Mobility F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-assistant-charge-daffaires-critical-metals-mobility-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
       "programme": "Stage - 6 mois - Origination & Advisory Finance Durable F/H",
       "category": "Stage / Internship",
       "market": "France",
@@ -174,31 +84,11 @@
     {
       "company": "Natixis",
       "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Assistant Chargé d’affaires - Trade Finance F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-assistant-charge-daffaires-trade-finance-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
       "programme": "Ingénieur Metals & Mining (F/H)",
       "category": "CDI / Permanent",
       "market": "France",
       "location": "Paris, Ile-de-France, France",
       "applicationUrl": "https://recrutement.natixis.com/job/ingenieur-metals-mining-f-h",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Chargé d'Affaires Infra & Energy finance - F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-charge-daffaires-infra-energy-finance-f-h",
       "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
@@ -212,56 +102,6 @@
       "firstSeenAt": "2026-12-19T01:27:53.785Z"
     },
     {
-      "company": "Axpo",
-      "logo": "careers.axpo.com.png",
-      "programme": "Market Risk Analyst (f/m/d)",
-      "category": "Stage / Internship",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://careers.axpo.com/jobs/8911522-market-risk-analyst-f-m-d",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "MKS PAMP",
-      "logo": "www.mkspamp.com.png",
-      "programme": "Intern, Sales - 6 to 9 months Sales · Geneva",
-      "category": "Stage / Internship",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://careers.mkspamp.com/jobs/8893060-intern-sales-6-to-9-months",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "MKS PAMP",
-      "logo": "www.mkspamp.com.png",
-      "programme": "CDD/KYC Specialist Sales · Kuala Lumpur · Hybrid",
-      "category": "Stage / Internship",
-      "market": "Suisse",
-      "location": "Suisse",
-      "applicationUrl": "https://careers.mkspamp.com/jobs/8847014-cdd-kyc-specialist",
-      "firstSeenAt": "2026-12-19T01:27:53.785Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Assistant Chargé d'Affaires Financements Export Structurés",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Puteaux, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/assistant-charge-daffaires-financements-export-structures-1459-fr",
-      "firstSeenAt": "2026-12-18T09:50:44.621Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Optimisation des contrôles dépositaire titrisation - F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-optimisation-des-controles-depositaire-titrisation-f-h",
-      "firstSeenAt": "2026-12-17T22:55:59.361Z"
-    },
-    {
       "company": "Barclays",
       "logo": "home.barclays.png",
       "programme": "Sales, Trading and Structuring Off Cycle Internship Programme",
@@ -270,36 +110,6 @@
       "location": "France",
       "applicationUrl": "https://barclays.wd3.myworkdayjobs.com/en-US/Private/job/Paris-52-avenue-Hoche/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124763-1",
       "firstSeenAt": "2026-12-17T19:09:27.637Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Alternative Credit Structuring F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-alternative-credit-structuring-f-h",
-      "firstSeenAt": "2026-12-17T19:09:27.637Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Ingénierie Financière Quantitative F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-ingenierie-financiere-quantitative-f-h",
-      "firstSeenAt": "2026-12-16T18:07:15.383Z"
-    },
-    {
-      "company": "Wisdomtree",
-      "logo": "www.wisdomtree.com.png",
-      "programme": "ETF Sales Intern",
-      "category": "Off-Cycle Internship",
-      "market": "France",
-      "location": "France",
-      "applicationUrl": "https://jobs.lever.co/wisdomtree-2/c406d27f-daad-4918-828b-181056be0b0b",
-      "firstSeenAt": "2026-12-15T14:08:44.979Z"
     },
     {
       "company": "Euronext",
@@ -312,16 +122,6 @@
       "firstSeenAt": "2026-12-14T17:40:14.210Z"
     },
     {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Chargé d’études Trade Finance structuré",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "La Defense, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/charge-detudes-trade-finance-structure-423-fr",
-      "firstSeenAt": "2026-12-12T06:00:06.346Z"
-    },
-    {
       "company": "Citi",
       "logo": "www.citi.com.png",
       "programme": "Sales and Trading, Full Time Analyst, 2027",
@@ -332,36 +132,6 @@
       "firstSeenAt": "2026-12-10T23:03:11.318Z"
     },
     {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Assistant analyste risque de marché F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-assistant-analyste-risque-de-marche-f-h",
-      "firstSeenAt": "2026-12-05T12:13:54.094Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "Chargé Validation de Modèles Fixed Income",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "La Defense, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/charge-validation-de-modeles-fixed-income-469-fr",
-      "firstSeenAt": "2026-12-03T19:39:08.133Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage – 6 mois – Syndication Financements Immobiliers F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-syndication-financements-immobiliers-f-h",
-      "firstSeenAt": "2026-12-01T02:30:28.679Z"
-    },
-    {
       "company": "Société Générale",
       "logo": "careers.societegenerale.com.png",
       "programme": "Assistant Sales",
@@ -370,46 +140,6 @@
       "location": "La Defense, France",
       "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/assistant-sales-26000IUP-fr",
       "firstSeenAt": "2026-11-27T22:07:08.884Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Commodity Structured Finance Analyst F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-commodity-structured-finance-analyst-f-h",
-      "firstSeenAt": "2026-11-25T15:47:57.894Z"
-    },
-    {
-      "company": "Société Générale",
-      "logo": "careers.societegenerale.com.png",
-      "programme": "[STAGE] - ALM Pilotage et Trésorerie",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Boulogne-Billancourt, France",
-      "applicationUrl": "https://careers.societegenerale.com/offres-d-emploi/stage-alm-pilotage-et-tresorerie-26000NXM-fr",
-      "firstSeenAt": "2026-11-24T21:24:27.765Z"
-    },
-    {
-      "company": "Nomura",
-      "logo": "www.nomura.com.png",
-      "programme": "2027 - Global Markets - NAIM FSOPS - 6 Month Off Cycle Internship",
-      "category": "Off-Cycle Internship",
-      "market": "France",
-      "location": "France",
-      "applicationUrl": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1580-2027-Global-Markets-NAIM-FSOPS-6-Month-Off-Cycle-Internship-Paris/en-GB",
-      "firstSeenAt": "2026-11-12T12:54:58.267Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - Structuration SECM - F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-structuration-secm-f-h",
-      "firstSeenAt": "2026-11-09T22:32:20.306Z"
     },
     {
       "company": "Société Générale",
@@ -442,26 +172,6 @@
       "firstSeenAt": "2026-10-13T17:42:44.287Z"
     },
     {
-      "company": "Marex",
-      "logo": "www.marex.com.png",
-      "programme": "Quantitative Researcher Internship",
-      "category": "Off-Cycle Internship",
-      "market": "France",
-      "location": "France",
-      "applicationUrl": "https://marex.breezy.hr/p/d1bbc6d3ab0a01-quantitative-researcher-internship",
-      "firstSeenAt": "2026-10-12T19:54:59.805Z"
-    },
-    {
-      "company": "Natixis",
-      "logo": "natixis.groupebpce.com.png",
-      "programme": "Stage - 6 mois - IT Quant Equity Pricing F/H",
-      "category": "Stage / Internship",
-      "market": "France",
-      "location": "Paris, Ile-de-France, France",
-      "applicationUrl": "https://recrutement.natixis.com/job/stage-6-mois-it-quant-equity-pricing-f-h",
-      "firstSeenAt": "2026-10-02T18:30:31.104Z"
-    },
-    {
       "company": "Qube RT",
       "logo": "www.qube-rt.com.png",
       "programme": "2027 - Internship, Quantitative Research",
@@ -475,7 +185,7 @@
       "company": "Qube RT",
       "logo": "www.qube-rt.com.png",
       "programme": "2027 - Internship, Quantitative Research",
-      "category": "Graduate Programme",
+      "category": "Stage / Internship",
       "market": "France",
       "location": "France",
       "applicationUrl": "https://www.qube-rt.com/careers/job?gh_jid=8785833002",
@@ -508,7 +218,7 @@
       "category": "Summer Internship",
       "market": "France",
       "location": "France",
-      "applicationUrl": "https://app.the-trackr.com/france-finance/summer-internships",
+      "applicationUrl": "https://app.the-trackr.com/programme/ailv7hcmmo/quantitative-researcher-intern",
       "firstSeenAt": "2026-07-11T11:07:58.846Z"
     },
     {
@@ -535,7 +245,7 @@
       "company": "EDF Trading",
       "logo": "www.edftrading.com.png",
       "programme": "Energy Commodities Trading - Internship",
-      "category": "Graduate Programme",
+      "category": "Stage / Internship",
       "market": "France",
       "location": "France",
       "applicationUrl": "https://app.the-trackr.com/programme/no3dkzgpna/energy-commodities-trading-internship",
